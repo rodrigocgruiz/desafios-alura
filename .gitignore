@@ -4,6 +4,9 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+### Token ###
+Token
+
 ### Eclipse ###
 .apt_generated
 .classpath
